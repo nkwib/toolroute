@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { expectTypeOf } from 'vitest';
+import { expectTypeOf, test } from 'vitest';
 import { defineTool } from '../src/index.js';
 import type { Tool } from 'ai';
 
@@ -25,3 +25,5 @@ type DefShape = typeof search;
 type Compat = Pick<DefShape, 'description' | 'inputSchema' | 'execute'>;
 expectTypeOf<Compat['description']>().toMatchTypeOf<Tool['description']>();
 expectTypeOf<Compat['inputSchema']>().toMatchTypeOf<Tool['inputSchema']>();
+
+test('type assertions compile', () => {});
