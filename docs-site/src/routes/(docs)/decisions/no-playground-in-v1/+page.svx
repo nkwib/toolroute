@@ -1,6 +1,6 @@
 <script>
-  import DemoTerminal from '$lib/components/DemoTerminal.svelte';
-  import Callout from '$lib/components/Callout.svelte';
+  import DemoTerminal from '#lib/components/DemoTerminal.svelte';
+  import Callout from '#lib/components/Callout.svelte';
 
   const replacementBody = `<span class="cmt"># Same illegal call. Type-level + runtime, side by side.</span>
 <span class="prompt">$</span> tsc --noEmit examples/code-review-agent/illegal-call.demo.ts

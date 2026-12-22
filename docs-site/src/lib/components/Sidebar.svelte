@@ -1,12 +1,12 @@
 <script>
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
 
   /** @type {{ sections: { label: string, items: { href: string, label: string }[] }[] }} */
   let { sections } = $props();
 
   function isActive(href) {
-    const pathname = $page.url.pathname;
-    const hash = $page.url.hash;
+    const pathname = page.url.pathname;
+    const hash = page.url.hash;
     if (href.includes('#')) {
       const [base, h] = href.split('#');
       return pathname === base && hash === '#' + h;

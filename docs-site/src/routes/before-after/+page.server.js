@@ -1,4 +1,4 @@
-import { highlight } from "$lib/highlight.js";
+import { highlight } from "#lib/highlight.js";
 
 export const prerender = true;
 

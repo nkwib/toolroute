@@ -1,7 +1,7 @@
 <script>
-  import Callout from '$lib/components/Callout.svelte';
-  import RouterGraph from '$lib/components/RouterGraph.svelte';
-  import DemoTerminal from '$lib/components/DemoTerminal.svelte';
+  import Callout from '#lib/components/Callout.svelte';
+  import RouterGraph from '#lib/components/RouterGraph.svelte';
+  import DemoTerminal from '#lib/components/DemoTerminal.svelte';
 
   const heroDemoBody = `<span class="cmt"># 1. tsc — compile-time rejection</span>
 <span class="prompt">$</span> tsc --noEmit examples/code-review-agent/illegal-call.demo.ts

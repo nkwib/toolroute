@@ -1,6 +1,6 @@
 <script>
-  import DemoTerminal from '$lib/components/DemoTerminal.svelte';
-  import Callout from '$lib/components/Callout.svelte';
+  import DemoTerminal from '#lib/components/DemoTerminal.svelte';
+  import Callout from '#lib/components/Callout.svelte';
 
   const spikeRunBody = `<span class="prompt">$</span> pnpm tsx examples/code-review-agent/run.ts
 [runner] router=<span class="str">toolroute@0.2.0+ai-sdk@6.0.174</span>
