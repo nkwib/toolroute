@@ -10,6 +10,26 @@ updates:
         update-types:
           - minor
           - patch
+  # docs-site has its own lockfile. Kit, vite and vite-plugin-svelte majors only
+  # work together, so the stack moves as one PR, majors included.
+  - package-ecosystem: npm
+    directory: /docs-site
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    groups:
+      docs-stack:
+        patterns:
+          - "vite"
+          - "svelte"
+          - "@sveltejs/*"
+          - "mdsvex"
+      docs-other:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
   - package-ecosystem: github-actions
     directory: /
     schedule:

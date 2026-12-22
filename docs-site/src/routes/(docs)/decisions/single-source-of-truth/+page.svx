@@ -1,5 +1,5 @@
 <script>
-  import RouterGraph from '$lib/components/RouterGraph.svelte';
+  import RouterGraph from '#lib/components/RouterGraph.svelte';
 </script>
 
 # Single source of truth

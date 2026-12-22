@@ -1,5 +1,5 @@
 <script>
-  import version from '$lib/generated/version.js';
+  import version from '#lib/generated/version.js';
 
   // Deep-link to the TS Playground with the canonical narrowing demo.
   const PLAYGROUND_URL =

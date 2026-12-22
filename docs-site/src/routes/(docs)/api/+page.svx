@@ -1,6 +1,6 @@
 <script>
-  import ApiSignature from '$lib/components/ApiSignature.svelte';
-  import Callout from '$lib/components/Callout.svelte';
+  import ApiSignature from '#lib/components/ApiSignature.svelte';
+  import Callout from '#lib/components/Callout.svelte';
 </script>
 
 # API reference
