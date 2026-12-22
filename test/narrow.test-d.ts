@@ -1,4 +1,4 @@
-import { expectTypeOf } from 'vitest';
+import { expectTypeOf, test } from 'vitest';
 import {
   createRouterFromTools,
   type NextTools,
@@ -23,3 +23,5 @@ expectTypeOf<keyof AfterCommit>().toEqualTypeOf<never>();
 // Start of run (prev=null): entry tools = those with non-empty nextAllowed
 type AtStart = NextTools<R, null>;
 expectTypeOf<keyof AtStart>().toEqualTypeOf<'search' | 'review'>();
+
+test('type assertions compile', () => {});

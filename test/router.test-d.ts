@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { expectTypeOf } from 'vitest';
+import { expectTypeOf, test } from 'vitest';
 import { defineTool, createRouterFromTools } from '../src/index.js';
 import { codeReviewTools } from '../examples/code-review-agent/tools.js';
 
@@ -24,3 +24,5 @@ const a = defineTool({
 const single = createRouterFromTools([a]);
 type SingleKeys = keyof typeof single.tools;
 expectTypeOf<SingleKeys>().toEqualTypeOf<'a'>();
+
+test('type assertions compile', () => {});
