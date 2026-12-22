@@ -5,6 +5,11 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # tsup builds the .d.ts files through the TypeScript compiler API,
+      # which typescript@7 does not ship.
+      - dependency-name: typescript
+        versions: [">=7.0.0"]
     groups:
       minor-and-patch:
         update-types:
@@ -17,6 +22,10 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 3
+    ignore:
+      # mdsvex 1.x is a rewrite without escapeSvelte, which vite.config.js imports.
+      - dependency-name: mdsvex
+        update-types: ["version-update:semver-major"]
     groups:
       docs-stack:
         patterns:
