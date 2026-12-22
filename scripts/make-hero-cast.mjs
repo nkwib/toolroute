@@ -18,6 +18,7 @@ function captureCommand(cmd) {
 
 const tsc = captureCommand(
   'npx tsc --noEmit examples/code-review-agent/illegal-call.demo.ts ' +
+    '--ignoreConfig --types node ' +
     '--target ES2022 --module ESNext --moduleResolution Bundler ' +
     '--strict --skipLibCheck',
 );
